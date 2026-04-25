@@ -22,7 +22,7 @@ public class EmailTemplate {
         templates.put(name, content);
     }
 
-    // TYPO: "retreive" instead of "retrieve"
+    # FIXED: retrieve
     // BUG: Doesn't check if template exists - returns null
     public String retrieve(String name) {
         if(!templates.containsKey(name)){
@@ -47,7 +47,7 @@ public class EmailTemplate {
         return template;
     }
 
-    // TYPO: "dlete" instead of "delete"
+    # FIXED: delete
     public void deleteTemplate(String name) {
         templates.remove(name);
         subjects.remove(name);
@@ -58,7 +58,7 @@ public class EmailTemplate {
         subjects.put("welcome", "Welcome!");
     }
 
-    // TYPO: "getSubjct" instead of "getSubject"
+    # FIXED: getSubject
     public String getSubject(String templateName) {
         return subjects.get(templateName);
     }

@@ -20,9 +20,9 @@ public class DataProcessor {
         return lines;
     }
 
-    // TYPO: "wirte" instead of "write"
+    # FIX: renamed to writeFile instead of "write"
     // BUG: FileWriter never closed - RESOURCE LEAK
-    public void wirteFile(String filepath, List<String> data) throws IOException {
+    public void writeFile(String filepath, List<String> data) throws IOException {
         FileWriter writer = new FileWriter(filepath);
         for (String line : data) {
             writer.write(line + "\n");
@@ -46,7 +46,7 @@ public class DataProcessor {
         return sum / numbers.size();
     }
 
-    // TYPO: "medain" instead of "median"
+    # FIXED: median
     // BUG: Doesn't handle even-length lists correctly
     // BUG: Doesn't handle empty lists
     public double median(List<Double> numbers) {
@@ -80,8 +80,8 @@ public class DataProcessor {
         return Math.sqrt(sumSquares / numbers.size());
     }
 
-    // TYPO: "readLins" instead of "readLines"
-    public int readLins(String filepath) throws IOException {
+    # FIXED: readLines
+    public int readLines(String filepath) throws IOException {
         return readFile(filepath).size();
     }
 }

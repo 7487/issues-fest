@@ -18,16 +18,16 @@ def remove_duplicates(lst):
 def chunk_list(lst, size):
     return [lst[i:i + size] for i in range(0, len(lst), size)]
 
-# TYPO: "flattern" instead of "flatten"
-def flattern_list(nested_list):
+# FIX: renamed to flatten instead of "flatten"
+def flatten_list(nested_list):
     result = []
     for item in nested_list:
         if isinstance(item, list):
-            result.extend(flattern_list(item))
+            result.extend(flatten_list(item))
         else:
             result.append(item)
     return result
 
-# BUG: integer division loses precision
-def avrerage(numbers):
+
+def average(numbers):
     return sum(numbers) / len(numbers)

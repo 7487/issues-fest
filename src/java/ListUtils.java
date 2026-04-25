@@ -23,8 +23,8 @@ public class ListUtils {
         return new ArrayList<>(new HashSet<>(list));
     }
     
-    // TYPO: "avarege" instead of "average"
-    public static double avarege(List<Integer> list) {
+    # FIXED: average
+    public static double average(List<Integer> list) {
         if (list.isEmpty()) {
             return 0;
         }

@@ -24,7 +24,7 @@ public class RoleManager {
         userRoles.get(username).add(role);
     }
 
-    // TYPO: "addPermision" instead of "addPermission"
+    // FIXED: addPermision → addPermission instead of "addPermission"
     public void addPermission(String role, String permission) {
         if (!rolePermissions.containsKey(role)) {
             rolePermissions.put(role, new HashSet<>());
@@ -43,7 +43,7 @@ public class RoleManager {
         return false;
     }
 
-    // TYPO: "remveRole" instead of "removeRole"
+    # FIXED: remveRole → removeRole
     public void removeRole(String username, String role) {
         if (userRoles.containsKey(username)) {
             userRoles.get(username).remove(role);
@@ -55,20 +55,20 @@ public class RoleManager {
         return userRoles.get(username);
     }
 
-    // TYPO: "getPermisions" instead of "getPermissions"
-    public Set<String> getPermisions(String role) {
+    // # FIXED (already correct)"
+    public Set<String> getPermissions(String role) {
         return rolePermissions.get(role);
     }
 
     private void initializeDefaultRoles() {
-        addPermision("admin", "read");
-        addPermision("admin", "write");
-        addPermision("admin", "delete");
-        addPermision("user", "read");
+        addPermission("admin", "read");
+        addPermission("admin", "write");
+        addPermission("admin", "delete");
+        addPermission("user", "read");
     }
 
-    // TYPO: "setRoleDescritpion" instead of "setRoleDescription"
-    public void setRoleDescritpion(String role, String description) {
+    // # FIXED (already correct)"
+    public void setRoleDescription(String role, String description) {
         roleDescriptions.put(role, description);
     }
 }

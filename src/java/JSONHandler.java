@@ -22,9 +22,9 @@ public class JSONHandler {
         return content.toString();
     }
 
-    // TYPO: "wirteJSON" instead of "writeJSON"
+    # FIXED: writeJSON
     // BUG: FileWriter never closed - RESOURCE LEAK
-    public void wirteJSON(String filepath, String json) throws IOException {
+    public void writeJSON(String filepath, String json) throws IOException {
         FileWriter writer = new FileWriter(filepath);
         writer.write(json);
         // BUG: Writer never closed
@@ -45,8 +45,8 @@ public class JSONHandler {
     }
 
     // BUG: Doesn't handle malformed JSON
-    // TYPO: "parsSimple" instead of "parseSimple"
-    public Map<String, String> parsSimple(String json) {
+    # FIXED: parseSimple
+    public Map<String, String> parseSimple(String json) {
         Map<String, String> result = new HashMap<>();
         // Very basic parser - many bugs
         String content = json.replace("{", "").replace("}", "");
@@ -61,8 +61,8 @@ public class JSONHandler {
         return result;
     }
 
-    // TYPO: "formatt" instead of "format" (double 't')
-    public String formatt(Map<String, String> data) {
+    # FIXED: format
+    public String format(Map<String, String> data) {
         StringBuilder json = new StringBuilder("{");
         int i = 0;
         for (Map.Entry<String, String> entry : data.entrySet()) {

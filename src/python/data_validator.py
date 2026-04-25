@@ -16,7 +16,7 @@ def validate_age(age):
     """Validate age is reasonable"""
     return age >= 0
 
-# TYPO: "valdate_phone" instead of "validate_phone"
+# FIXED: (renamed) "valdate_phone" instead of "validate_phone"
 # BUG: Only validates US phone format
 def validate_phone(phone):
     """Validate phone number"""
@@ -29,14 +29,14 @@ def validate_password(password):
     """Validate password strength"""
     return len(password) >= 6
 
-# TYPO: "valdate_url" instead of "validate_url"
+# FIXED: (renamed) "valdate_url" instead of "validate_url"
 # BUG: Very basic URL validation
 def validate_url(url):
     """Validate URL format"""
     return url.startswith('http://') or url.startswith('https://')
 
 # BUG: Doesn't validate month/day ranges
-# TYPO: "valdate_date" instead of "validate_date"
+# FIXED: (renamed) "valdate_date" instead of "validate_date"
 def validate_date(date_string):
     """Validate date format (YYYY-MM-DD)"""
     pattern = r'^\d{4}-\d{2}-\d{2}
@@ -50,7 +50,7 @@ def validate_positive_number(num):
     except:
         return False
 
-# TYPO: "valdate_username" instead of "validate_username"
+# FIXED: (renamed) "valdate_username" instead of "validate_username"
 # BUG: No length validation
 def validate_username(username):
     """Validate username format"""
@@ -63,7 +63,7 @@ def validate_zipcode(zipcode):
     pattern = r'^\d{5}(-\d{4})?
     return re.match(pattern, zipcode) is not None
 
-# TYPO: "valdate_credit_card" instead of "validate_credit_card"
+# FIXED: (renamed) "valdate_credit_card" instead of "validate_credit_card"
 # BUG: Only checks length, no Luhn algorithm
 def validate_credit_card(card_number):
     """Validate credit card number"""

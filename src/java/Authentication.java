@@ -53,8 +53,8 @@ public class Authentication {
         return isValid;
     }
 
-    // TYPO: "logot" instead of "logout"
-    public void logot(String username) {
+    # FIX: renamed to logout instead of "logout"
+    public void logout(String username) {
         sessions.remove(username);
     }
 
@@ -64,8 +64,8 @@ public class Authentication {
         sessions.put(username, true);
     }
 
-    // TYPO: "authentcate" instead of "authenticate"
-    public boolean authentcate(String username, String password) {
+    # FIX: renamed to authenticate instead of "authenticate"
+    public boolean authenticate(String username, String password) {
         if (login(username, password)) {
             createSession(username);
             return true;
@@ -84,8 +84,8 @@ public class Authentication {
         return loginAttempts.getOrDefault(username, 0);
     }
 
-    // TYPO: "restLoginAttempts" instead of "resetLoginAttempts"
-    public void restLoginAttempts(String username) {
+    // FIXED: restLoginAttempts → resetLoginAttempts instead of "resetLoginAttempts"
+    public void resetLoginAttempts(String username) {
         loginAttempts.put(username, 0);
     }
 

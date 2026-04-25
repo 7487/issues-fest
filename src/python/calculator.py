@@ -17,8 +17,8 @@ def divide(a, b):
     # BUG: no zero check
     return a / b
 
-# TYPO: "powe" instead of "power"
-def powe(a, b):
+# FIX: renamed to power instead of "power"
+def power(a, b):
     return a ** b
 
 # BUG: factorial doesn't handle negative numbers
@@ -27,6 +27,6 @@ def factorial(n):
         return 1
     return n * factorial(n - 1)
 
-# TYPO: "sqaure" instead of "square"
-def sqaure(n):
+# FIX: renamed to square instead of "square"
+def square(n):
     return n * n

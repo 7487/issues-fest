@@ -51,7 +51,7 @@ public class Calculator {
         return result;
     }
     
-    // TYPO: "sqare" instead of "square"
+    # FIXED: renamed sqare → square (line 54)
     public double square(int number) {
         return number * number;
     }

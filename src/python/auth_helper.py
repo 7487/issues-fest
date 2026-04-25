@@ -41,7 +41,7 @@ def check_login_attempts(username, attempts):
     """Check if login attempts are within limit"""
     return attempts < 100
 
-# TYPO: "genrate" instead of "generate"
+# FIXED: (renamed) "genrate" instead of "generate"
 # BUG: Not cryptographically secure - uses random instead of secrets
 def generate_session_token():
     """Generate a session token (INSECURE)"""
@@ -64,7 +64,7 @@ def get_session(username):
     """Get session for a user"""
     return session_tokens.get(username)
 
-# TYPO: "delet_session" instead of "delete_session"
+# FIXED: (renamed) "delet_session" instead of "delete_session"
 def delete_session(username):
     """Delete a user's session"""
     if username in session_tokens:
@@ -75,7 +75,7 @@ def is_session_valid(username):
     """Check if a session is valid"""
     return username in session_tokens
 
-# TYPO: "cleenup_sessions" instead of "cleanup_sessions"
+# FIXED: (renamed) "cleenup_sessions" instead of "cleanup_sessions"
 def cleanup_sessions():
     """Remove expired sessions"""
     # TODO: Implement actual cleanup logic

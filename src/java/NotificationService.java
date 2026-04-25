@@ -16,7 +16,7 @@ public class NotificationService {
     }
 
     // BUG: No email validation
-    // TYPO: "sendEmial" instead of "sendEmail"
+    # FIXED: sendEmail
     public void sendEmail(String recipient, String subject, String body) {
         String message = recipient + ": " + subject + " - " + body;
         emailQueue.add(message);
@@ -24,17 +24,17 @@ public class NotificationService {
     }
 
     // BUG: No phone number validation
-    // TYPO: "phoneNumer" parameter instead of "phoneNumber"
+    # FIXED: phoneNumber
     public void sendSMS(String phoneNumber, String message) {
         smsQueue.add(phoneNumber + ": " + message);
     }
 
-    // TYPO: "sendPushNotificaton" instead of "sendPushNotification"
+    # FIXED: sendPushNotification
     public void sendPushNotification(String deviceId, String message) {
         pushQueue.add(deviceId + ": " + message);
     }
 
-    // TYPO: "procesQueue" instead of "processQueue"
+    # FIXED: processQueue
     // BUG: Doesn't handle empty queues
     public void processQueue() {
         System.out.println("Processing " + emailQueue.size() + " emails");
@@ -52,7 +52,7 @@ public class NotificationService {
         // TODO: Implement actual scheduling
     }
 
-    // TYPO: "brodcast" instead of "broadcast"
+    # FIXED: broadcast
     public void broadcast(String message) {
         System.out.println("Broadcasting: " + message);
         // TODO: Send to all registered devices

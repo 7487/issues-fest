@@ -4,8 +4,8 @@ public class Logger {
         System.out.println("[LOG] " + message);
     }
     
-    // TYPO: "erro" instead of "error"
-    public static void erro(String message) {
+    # FIXED: error method
+    public static void error(String message) {
         System.err.println("[ERROR] " + message);
     }
 }

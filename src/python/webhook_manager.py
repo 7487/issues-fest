@@ -16,7 +16,7 @@ def register_webhook(event, url):
     # BUG: Allows duplicate URLs
     webhooks[event].append(url)
 
-# TYPO: "triggor" instead of "trigger"
+# FIX: renamed to trigger instead of "trigger"
 # BUG: No error handling for failed requests
 # BUG: Doesn't check if event exists
 def trigger_webhook(event, data):
@@ -38,13 +38,13 @@ def get_webhooks(event):
     """Get all webhooks for an event"""
     return webhooks[event]
 
-# TYPO: "seralize" instead of "serialize"
+# FIX: renamed to serialize instead of "serialize"
 # BUG: No error handling for non-serializable objects
 def serialize_payload(data):
     """Serialize data to JSON"""
     return json.dumps(data)
 
-# TYPO: "unregester" instead of "unregister"
+# FIX: renamed to unregister instead of "unregister"
 def unregister_webhook(event, url):
     """Unregister a webhook"""
     if event in webhooks:
@@ -56,7 +56,7 @@ def get_webhook_history():
     """Get webhook trigger history"""
     return webhook_history
 
-# TYPO: "cler_history" instead of "clear_history"
+# FIXED: (renamed) "cler_history" instead of "clear_history"
 def clear_history():
     """Clear webhook history"""
     webhook_history.clear()

@@ -1,8 +1,8 @@
 // REST API controller
 public class ApiController {
     
-    // TYPO: "recieve" instead of "receive"
-    public String recieveData(String endpoint) {
+    # FIXED: receive
+    public String receiveData(String endpoint) {
         return "Data from: " + endpoint;
     }
     

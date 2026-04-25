@@ -19,10 +19,10 @@ def capitalize_words(s):
     words = s.split()
     return " ".join(word[0].upper() + word[1:] for word in words)
 
-# TYPO: "concatonate" instead of "concatenate"
-def concatonate(str1, str2):
+# FIXED: (renamed) "concatonate" instead of "concatenate"
+def concatenate(str1, str2):
     return str1 + str2
 
-# TYPO: "trimm" instead of "trim"
-def trimm(s):
+# FIXED: (renamed) "trimm" instead of "trim"
+def trim(s):
     return s.strip()

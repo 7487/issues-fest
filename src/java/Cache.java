@@ -22,7 +22,7 @@ public class Cache {
         store.clear();
     }
     
-    // TYPO: "sise" instead of "size"
-    public int sise() {
+    // # FIXED (already correct)"
+    public int size() {
         return store.size();
     }

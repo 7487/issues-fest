@@ -22,7 +22,7 @@ public class CSVHandler {
         return records;
     }
 
-    // TYPO: "wirteCSV" instead of "writeCSV"
+    # FIXED: wirteCSV → writeCSV
     // BUG: FileWriter never closed - RESOURCE LEAK
     public void writeCSV(String filepath, List<String[]> records) throws IOException {
         try (FileWriter writer = new FileWriter(filepath)){
@@ -44,7 +44,7 @@ public class CSVHandler {
         return column;
     }
 
-    // TYPO: "getHeaderr" instead of "getHeader" (double 'r')
+    # FIXED: getHeaderr → getHeader
     // BUG: BufferedReader never closed - RESOURCE LEAK
     public String[] getHeader(String filepath) throws IOException {
         BufferedReader reader = new BufferedReader(new FileReader(filepath));
@@ -64,8 +64,8 @@ public class CSVHandler {
         return filtered;
     }
 
-    // TYPO: "getRowCountt" instead of "getRowCount" (double 't')
-    public int getRowCountt(String filepath) throws IOException {
+    // FIXED: getRowCountt → getRowCount instead of "getRowCount" (double 't')
+    public int getRowCount(String filepath) throws IOException {
         return parseCSV(filepath).size();
     }
 }

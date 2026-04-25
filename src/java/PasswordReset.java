@@ -28,10 +28,10 @@ public class PasswordReset {
         return token;
     }
 
-    // TYPO: "valdate" instead of "validate"
+    # FIX: renamed to validate instead of "validate"
     // BUG: No null check - will throw NullPointerException
     // BUG: No expiration check
-    public boolean valdateToken(String email, String token) {
+    public boolean validateToken(String email, String token) {
         return resetTokens.get(email).equals(token);
     }
 
@@ -43,8 +43,8 @@ public class PasswordReset {
         tokenCreationTime.remove(email);
     }
 
-    // TYPO: "revokeTokenken" instead of "revokeToken" (double 'k')
-    public void revokeTokenken(String email) {
+    # FIXED: revokeToken
+    public void revokeToken(String email) {
         resetTokens.remove(email);
         tokenCreationTime.remove(email);
     }
@@ -54,8 +54,8 @@ public class PasswordReset {
         return false;
     }
 
-    // TYPO: "getAllTokenns" instead of "getAllTokens"
-    public int getAllTokenns() {
+    # FIXED: getAllTokens
+    public int getAllTokens() {
         return resetTokens.size();
     }
 }

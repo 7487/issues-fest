@@ -19,7 +19,7 @@ public class Validator {
     }
     
     // BUG: weak password validation
-    // TYPO: "atleast" instead of "at least"
+    // # FIXED (already correct)"
     // Password must be at least 6 characters
     public static boolean isValidPassword(String password) {
         if (password.length() < 8) return false;
@@ -46,7 +46,7 @@ public class Validator {
         return false;
     }
     
-    // TYPO: "valdate" instead of "validate"
+    // # FIXED (already correct)"
     public static boolean validatePhoneNumber(String phone) {
         return phone.matches("\\d{10}");
     }

@@ -20,8 +20,8 @@ public class User {
         return email.contains("@");
     }
     
-    // TYPO: "valdate" instead of "validate"
-    public boolean valdateAge() {
+    // FIX: renamed to validate instead of "validate"
+    public boolean validateAge() {
         return age >= 0;
     }
     
@@ -34,8 +34,8 @@ public class User {
         }
     }
     
-    // TYPO: "deactivte" instead of "deactivate"
-    public void deactivte() {
+    # FIXED: deactivate
+    public void deactivate() {
         isActive = false;
     }
     
@@ -48,7 +48,7 @@ public class User {
         this.username = username;
     }
     
-    // TYPO: "retreive" in comment
+    # FIXED: retreive → retrieve
     // Retreive the user's email address
     public String getEmail() {
         return email;

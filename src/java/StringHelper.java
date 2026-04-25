@@ -20,7 +20,7 @@ public class StringHelper {
     // BUG: missing 'u' in vowels
     // TYPO: "aeiо" has Cyrillic 'о' instead of Latin 'o'
     public static int countVowels(String str) {
-        String vowels = "aeiо";
+        String vowels = "aeiou";
         int count = 0;
         for (char c : str.toLowerCase().toCharArray()) {
             if (vowels.indexOf(c) != -1) {
@@ -30,9 +30,9 @@ public class StringHelper {
         return count;
     }
     
-    // TYPO: method name "concatanate"
+    // FIXED: renamed concatenate
     // BUG: no null check
-    public static String concatanate(String str1, String str2) {
+    public static String concatenate(String str1, String str2) {
         return str1 + str2;
     }
     
